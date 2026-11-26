@@ -5,7 +5,7 @@ Pokédex en español construida con Next.js 16 (App Router), React, TypeScript y
 ## Ejecutar 
 
 Usá Node.js 22 LTS o 24 LTS con npm y una conexión a internet. `package.json`.
-
+version de desarrollo
 ```bash
 npm ci
 npm run dev
